@@ -4,7 +4,7 @@
   "description": "Production-ready wrapper for fingerprint image enhancement using Gabor filters",
   "main": "index.js",
   "bin": {
-    "finhance": "./bin/finhance.js"
+    "finhance": "bin/finhance.js"
   },
   "scripts": {
     "test": "node test.js"
