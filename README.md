@@ -68,6 +68,12 @@ npx finhance ./dataset --recursive
 # Process an entire ZIP file automatically
 npx finhance ./dataset.zip --format jpg
 
+# Generate a BioEnroll-style Student Verification PDF from student ZIPs or folders
+npx finhance ./students.zip --format pdf
+
+# Generate a single PDF from a folder containing multiple student/batch ZIPs
+npx finhance ./zips_folder --format pdf --output ./report.pdf
+
 # Only flip images horizontally (no enhancement)
 npx finhance ./dataset --flip-only
 
@@ -79,9 +85,9 @@ npx finhance ./image.jpg --res 4k
 ```
 
 ### Options
-*   `--output, -o`: Target output folder (Defaults to `<input_dir>/finhance_output`)
+*   `--output, -o`: Target output folder (or `.pdf` file path when `--format pdf`, defaults to `<input_dir>/finhance_output`)
 *   `--recursive, -r`: Recursively search subdirectories for images
-*   `--format, -f`: Output image format (`png` or `jpg`)
+*   `--format, -f`: Output format (`png`, `jpg`, or `pdf`)
 *   `--flip-only`: Bypass enhancement and just flip the images horizontally
 *   `--flip`: Applies enhancement AND flipping
 *   `--res`: Enhance image resolution (`1080p`, `2k`, `4k`) to fix blur
@@ -133,9 +139,9 @@ processFingerprints();
 **Returns**: `Promise<Array>` - An array of objects detailing the operation status (`success` or `error`) and output locations.
 
 #### Options Object
-*   **`outputDir`** *(string)* - Absolute or relative path to output directory
+*   **`outputDir`** *(string)* - Absolute or relative path to output directory (or `.pdf` file path when `format` is `'pdf'`)
 *   **`recursive`** *(boolean)* - Set to `true` to traverse subfolders (default: `false`)
-*   **`format`** *(string)* - `"png"` or `"jpg"` (default: `"png"`)
+*   **`format`** *(string)* - `"png"`, `"jpg"`, or `"pdf"` (default: `"png"`)
 *   **`cleanup`** *(boolean)* - Set to `false` to keep temp expanded zip files (default: `true`)
 *   **`flipOnly`** *(boolean)* - Set to `true` to ONLY flip images, ignoring enhancement.
 *   **`flip`** *(boolean)* - Set to `true` to perform both enhancement and flipping.
