@@ -147,8 +147,6 @@ processFingerprints();
 *   **`flip`** *(boolean)* - Set to `true` to perform both enhancement and flipping.
 *   **`res`** *(string)* - Target resolution for upscaling (e.g., `'1080p'`, `'2k'`, `'4k'`).
 
-## Credits & Attribution
+## License
 
-This npm package acts as an orchestrator wrapper around the excellent Python structural logic created by [Utkarsh-Deshmukh](https://github.com/Utkarsh-Deshmukh/Fingerprint-Enhancement-Python).
-
-The underlying Python source code is licensed under the **BSD 2-Clause License**. See [THIRD_PARTY_LICENSES.md](./THIRD_PARTY_LICENSES.md) for the full license text.
+This project is licensed under the **ISC License** — see [LICENSE](./LICENSE) for details.
